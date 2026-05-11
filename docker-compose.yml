@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  # 🌐 Frontend Angular
+  front:
+    build:
+      context: ./front
+      dockerfile: Dockerfile
+    ports:
+      - "4200:80"
+    depends_on:
+      - back
+    networks:
+      - chacarapsi-net
+
+  # ⚙️ Backend Node.js
+  back:
+    build:
+      context: ./back
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DB_HOST=db
+      - DB_PORT=5432
+      - DB_USER=postgres
+      - DB_PASS=postgres_secret
+      - DB_NAME=chacarapsi
+    depends_on:
+      - db
+    networks:
+      - chacarapsi-net
+
+  # 🗄️ Banco de Dados PostgreSQL
+  db:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres_secret
+      - POSTGRES_DB=chacarapsi
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - chacarapsi-net
+
+networks:
+  chacarapsi-net:
+    driver: bridge
+
+volumes:
+  pgdata:
