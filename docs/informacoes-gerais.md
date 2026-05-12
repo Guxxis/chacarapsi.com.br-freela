@@ -3,6 +3,7 @@
 Este documento centraliza as informações fundamentais do cliente para consultas rápidas durante o desenvolvimento.
 
 ## 🏢 Sobre o Negócio
+- **Domínio:** chacarapsi.com.br
 - **Nome do Cliente / Clínica:** ChácaraPsi
 - **Segmento:** Clínica de Psicologia e Bem-estar Mental
 - **Principais Serviços:** 
@@ -12,15 +13,15 @@ Este documento centraliza as informações fundamentais do cliente para consulta
 
 ## 📞 Contatos
 - **E-mail Principal:** [contato@chacarapsi.com.br]
-- **Telefone Fixo:** [(XX) XXXX-XXXX]
-- **WhatsApp:** [(XX) 9XXXX-XXXX] (Link: `wa.me/...`)
+- **Telefone Fixo:** (11) 91948-7022
+- **WhatsApp:** (11) 91948-7022 (Link: `wa.me/...`)
 
 ## 📍 Endereço
-- **Rua/Avenida:** [Nome da Rua, Número]
-- **Bairro:** [Bairro]
-- **Cidade/Estado:** [Cidade - UF]
-- **CEP:** [XXXXX-XXX]
-- **Referência:** [Ponto de referência, ex: "Próximo ao metrô..."]
+- **Rua/Avenida:** Rua Américo Brasiliense, 2171 – 2ºAndar, Sala 203
+- **Bairro:** Chácara Santo Antônio
+- **Cidade/Estado:** São Paulo - SP
+- **CEP:** 04715-005
+- **Referência:** Próximo à Estação Granja Julieta (CPTM)
 
 ## 🌐 Presença Digital
 - **Instagram:** [@chacarapsi]

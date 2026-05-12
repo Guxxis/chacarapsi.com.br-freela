@@ -1,0 +1,130 @@
+<app-breadcrumb [items]="[{label: 'Blog', url: '/blog'}]"></app-breadcrumb>
+
+<section class="mb-stack-lg text-center md:text-left max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+    <h1 class="font-h1 text-h1 text-primary mb-unit">Espaço de Reflexão</h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+        Artigos, reflexões e ferramentas práticas para ajudar você a cultivar uma mente mais tranquila e uma
+        vida mais equilibrada. Sinta-se em um porto seguro para aprender e crescer.
+    </p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+    <aside class="lg:col-span-3 lg:order-last flex flex-col gap-stack-md">
+        <div class="bg-surface-container rounded-xl p-[32px] shadow-[0_24px_40px_rgba(68,102,81,0.05)]">
+            <h3 class="font-h3 text-h3 text-on-surface mb-stack-sm">Categorias</h3>
+            <div class="flex flex-wrap gap-2">
+                <span class="bg-primary-container text-on-primary-container px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary hover:text-on-primary transition-colors">Ansiedade</span>
+                <span class="bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-secondary hover:text-on-secondary transition-colors">Mindfulness</span>
+                <span class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary-container hover:text-on-primary-container transition-colors">Autocuidado</span>
+                <span class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary-container hover:text-on-primary-container transition-colors">Relações</span>
+                <span class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary-container hover:text-on-primary-container transition-colors">Desenvolvimento</span>
+            </div>
+        </div>
+        <div class="bg-surface-container rounded-xl p-[32px] shadow-[0_24px_40px_rgba(68,102,81,0.05)]">
+            <h3 class="font-h3 text-h3 text-on-surface mb-stack-sm">Populares</h3>
+            <ul class="flex flex-col gap-4">
+                <li>
+                    <a class="group flex flex-col gap-1" href="#">
+                        <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors line-clamp-2">Como estabelecer limites saudáveis no ambiente de trabalho</span>
+                        <span class="font-caption text-caption text-outline">12 de Maio, 2024</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="group flex flex-col gap-1" href="#">
+                        <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors line-clamp-2">5 exercícios simples de respiração para momentos de crise</span>
+                        <span class="font-caption text-caption text-outline">05 de Maio, 2024</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="group flex flex-col gap-1" href="#">
+                        <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors line-clamp-2">A importância da rotina do sono para a regulação emocional</span>
+                        <span class="font-caption text-caption text-outline">28 de Abril, 2024</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </aside>
+    <div class="lg:col-span-9 grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+        <article class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+            <img alt="Imagem artigo ansiedade" class="w-full h-48 object-cover rounded-lg mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjxVqtG7Fhlc1Ksz1ZjPwdg_runzRtn-9mGail0KtGQ96NNfrGEcBF_MOV9BcpLOHE4i-u-amy4r0qSvPE_1xaqnu7o10dPymN_yQlqUXgBUta_eSidL2761kq4WaIOnB3UShilqSXObyRz_A-5_5ULRyavYpZCCSBsgxyYGzwB5aNMw8KdHdTZj98ct-bmUS1yxgBPe94sdS9gPeeY54_kpSzc0Ul-6rmrrZRwHIV53p6fYwwFo6A3nhIH8Ejz8ov52rjtQYjAn4" />
+            <div class="flex justify-between items-center">
+                <span class="bg-primary-container/30 text-on-primary-container px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Ansiedade</span>
+                <span class="font-caption text-caption text-outline">15 Mai 2024</span>
+            </div>
+            <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Compreendendo os sinais silenciosos da ansiedade no dia a dia</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                Muitas vezes, a ansiedade não se manifesta como um ataque de pânico óbvio, mas como um ruído de
+                fundo constante. Aprenda a identificar as pequenas tensões corporais e a procrastinação como
+                possíveis sinais e descubra formas gentis de acolher esse sentimento.
+            </p>
+            <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group" href="#">
+                Leia Mais
+                <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+            </a>
+        </article>
+        <article class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+            <img alt="Imagem artigo mindfulness" class="w-full h-48 object-cover rounded-lg mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlHgmeHws_9q3zY-2JUD0DpMsaWZ_yMh-lMzjbS80HEKumpUUAvJXCk2az40XGvjTYJnk-zqofXdJE_QGwHZ7dsbCFVveaADZv95l15f9hX2DG9_GK61GiS2ELxkj5A0jS8i0lS6-u8hJGC4C655llGtIk7tSsB2Q7d1ERCGIkdJQSfLvvjS2vkueViAUcrSXs_qJk0FLM-8TO0oWn7Ga2hu07gH-kxf_54IQBz4PZA0ZiO4_K50Zu1TvrnbEVUPPzf925_v9xVtI" />
+            <div class="flex justify-between items-center">
+                <span class="bg-secondary-container/50 text-on-secondary-container px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Mindfulness</span>
+                <span class="font-caption text-caption text-outline">10 Mai 2024</span>
+            </div>
+            <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Atenção Plena: Uma pausa necessária em um mundo acelerado</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                Praticar mindfulness não exige horas de meditação isolada. Descubra como inserir breves momentos
+                de consciência no seu cotidiano — enquanto toma café ou caminha — para reduzir o cortisol e
+                reconectar-se com o presente.
+            </p>
+            <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group" href="#">
+                Leia Mais
+                <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+            </a>
+        </article>
+        <article class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+            <img alt="Imagem artigo autocuidado" class="w-full h-48 object-cover rounded-lg mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu4kXh72Hia9llrF9rtwWJsbVZhYN6k34MxKEO07HHHsKidVzou5xa12_M9UqZ9jKXV8kc5dLiYf5o2emSyrptmQona2-Im-By_f4_L0lcTBpzys5AqSGp3AkXFSxtIoR9_k_156AeCISXf7o16yvA2aaJhQC4IlkeLM1Cp6OAePH8RBw-dPB8rxfOOqrfJd8vnM_P5YokYcaoGNyacDY2nwMwpq3p7YG_S3FQQmgv8q8hWh2185QnW-5LHlGEB4OFdkoOI3ycbUM" />
+            <div class="flex justify-between items-center">
+                <span class="bg-tertiary-container/30 text-on-tertiary-container px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Autocuidado</span>
+                <span class="font-caption text-caption text-outline">02 Mai 2024</span>
+            </div>
+            <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Por que o autocuidado verdadeiro não é egoísmo</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                Desconstruindo o mito de que cuidar de si mesmo é uma indulgência fútil. Entenda a diferença
+                entre conforto temporário e autocuidado estrutural, e como nutrir suas próprias bases é
+                essencial para poder cuidar dos outros de forma sustentável.
+            </p>
+            <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group" href="#">
+                Leia Mais
+                <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+            </a>
+        </article>
+        <article class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+            <img alt="Imagem artigo relações" class="w-full h-48 object-cover rounded-lg mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf64ct6wwGjRNtw_t7NuUjpMRky30KwFg_yXtmDz6ajOAcIR3PuudlgA_wby6bDP448h3ptbPR1p13YFMPmXy4Yzj-ee8utcr8HbZB9MOIoO2XojEd5iLEG5Qf0QT4JYnepANhJHEsZjE8LH0B4F_t6KsFhRBE80LMFLVN-NS6SLYyqvzp4XNsZXm6d9Hv2KBGc4baMjpctVmqDiBoV7306wEpkIXB55OWu6nsqAi_k4I4gBDSLrFn-GA4XM4DmmeA1I3BoaLcieE" />
+            <div class="flex justify-between items-center">
+                <span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Relações</span>
+                <span class="font-caption text-caption text-outline">25 Abr 2024</span>
+            </div>
+            <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Comunicação Não-Violenta: Construindo pontes em vez de muros</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                Conflitos são naturais, mas a forma como os gerenciamos define a saúde de nossos
+                relacionamentos. Explore os princípios básicos da Comunicação Não-Violenta (CNV) para expressar
+                suas necessidades com clareza e empatia.
+            </p>
+            <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group" href="#">
+                Leia Mais
+                <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+            </a>
+        </article>
+
+        <!-- Pagination Section -->
+        <div class="md:col-span-2 flex justify-center items-center gap-2 mt-stack-md mb-stack-lg">
+            <button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors disabled:opacity-50" disabled>
+                <span class="material-symbols-outlined">chevron_left</span>
+            </button>
+            <button class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary font-label-md">1</button>
+            <button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors font-label-md">2</button>
+            <button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors font-label-md">3</button>
+            <span class="text-on-surface-variant">...</span>
+            <button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors disabled:opacity-50">
+                <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+        </div>
+    </div>
+</div>

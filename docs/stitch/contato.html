@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contato - Cuidado Mental</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#aaccd9",
+                        "on-surface": "#1a1c1a",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f4f3f1",
+                        "surface-container-high": "#e9e8e5",
+                        "inverse-primary": "#abcfb6",
+                        "on-secondary-container": "#496975",
+                        "surface-tint": "#446651",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e3e2e0",
+                        "primary-container": "#7b9e87",
+                        "secondary": "#43636f",
+                        "secondary-container": "#c6e8f6",
+                        "tertiary-fixed-dim": "#cfc5b9",
+                        "on-tertiary-fixed": "#1f1b13",
+                        "on-tertiary-fixed-variant": "#4c463c",
+                        "surface-dim": "#dbdad7",
+                        "surface": "#faf9f6",
+                        "on-background": "#1a1c1a",
+                        "primary-fixed": "#c6ebd1",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#002111",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ebe1d4",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-primary-container": "#143523",
+                        "secondary-fixed": "#c6e8f6",
+                        "on-secondary-fixed": "#001f28",
+                        "on-surface-variant": "#424843",
+                        "primary-fixed-dim": "#abcfb6",
+                        "on-tertiary-container": "#332e25",
+                        "outline": "#727973",
+                        "inverse-on-surface": "#f2f1ee",
+                        "surface-container": "#efeeeb",
+                        "surface-bright": "#faf9f6",
+                        "primary": "#446651",
+                        "on-error-container": "#93000a",
+                        "background": "#faf9f6",
+                        "outline-variant": "#c1c8c1",
+                        "inverse-surface": "#2f312f",
+                        "tertiary": "#645d53",
+                        "tertiary-container": "#9d9589",
+                        "on-secondary-fixed-variant": "#2b4b56",
+                        "on-primary-fixed-variant": "#2d4d3a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "stack-md": "32px",
+                        "gutter": "24px",
+                        "stack-sm": "16px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px",
+                        "stack-lg": "64px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "h3": ["Source Serif 4"],
+                        "h1": ["Source Serif 4"],
+                        "h2": ["Source Serif 4"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "h1": ["48px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "h2": ["36px", { "lineHeight": "1.25", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .soft-elevation {
+            box-shadow: 0 12px 40px rgba(68, 102, 81, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md pt-[100px]">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full z-50 backdrop-blur-xl bg-surface/80 dark:bg-inverse-surface/80 shadow-[0_4px_30px_rgba(68,102,81,0.05)]">
+        <div class="flex justify-between items-center h-20 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+            <div class="font-h2 text-h2 font-semibold text-primary dark:text-primary-fixed">
+                Cuidado Mental
+            </div>
+            <div class="hidden md:flex gap-stack-md items-center font-body-md text-body-md">
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors hover:text-primary-container dark:hover:text-primary-fixed-dim transition-all"
+                    href="#">Home</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors hover:text-primary-container dark:hover:text-primary-fixed-dim transition-all"
+                    href="#">Quem Somos</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors hover:text-primary-container dark:hover:text-primary-fixed-dim transition-all"
+                    href="#">Serviços</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors hover:text-primary-container dark:hover:text-primary-fixed-dim transition-all"
+                    href="#">Blog</a>
+                <a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary pb-1 hover:text-primary-container dark:hover:text-primary-fixed-dim transition-all"
+                    href="#">Contato</a>
+            </div>
+            <div class="flex items-center gap-stack-sm">
+                <div class="hidden lg:flex gap-unit text-primary">
+                    <span
+                        class="material-symbols-outlined hover:text-primary-container transition-colors cursor-pointer"
+                        data-icon="phone">phone</span>
+                    <span
+                        class="material-symbols-outlined hover:text-primary-container transition-colors cursor-pointer"
+                        data-icon="mail">mail</span>
+                </div>
+                <button
+                    class="bg-primary text-on-primary px-stack-sm py-unit rounded-full font-label-md text-label-md scale-95 active:scale-90 transition-transform duration-200 hover:bg-primary-container hover:text-on-primary-container transition-colors">
+                    Agendar Consulta
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Main Content -->
+    <main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pb-stack-lg">
+        <!-- Header Section -->
+        <header class="py-stack-lg text-center max-w-2xl mx-auto">
+            <h1 class="font-h1 text-h1 text-primary mb-unit">Estamos aqui para ouvir</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+                Seja para tirar dúvidas, agendar sua primeira sessão ou simplesmente entender mais sobre nossa abordagem
+                humanizada, nosso espaço é seguro e nosso tempo é seu.
+            </p>
+        </header>
+        <!-- Bento Layout: Info & Form -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-stack-md mb-stack-lg">
+            <!-- Left Column: Contact Information -->
+            <div class="lg:col-span-5 flex flex-col gap-stack-sm">
+                <!-- Info Card: WhatsApp / Phone -->
+                <div
+                    class="bg-surface-container-low rounded-xl p-stack-sm soft-elevation flex items-start gap-stack-sm hover:bg-surface-container transition-colors">
+                    <div class="bg-secondary-container text-on-secondary-container p-unit rounded-full flex-shrink-0">
+                        <span class="material-symbols-outlined" data-icon="forum">forum</span>
+                    </div>
+                    <div>
+                        <h3 class="font-label-md text-label-md text-primary mb-1">WhatsApp &amp; Telefone</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">(11) 99999-0000</p>
+                        <p class="font-caption text-caption text-outline mt-1">Atendimento: Seg-Sex, 08h às 20h</p>
+                    </div>
+                </div>
+                <!-- Info Card: Email -->
+                <div
+                    class="bg-surface-container-low rounded-xl p-stack-sm soft-elevation flex items-start gap-stack-sm hover:bg-surface-container transition-colors">
+                    <div class="bg-secondary-container text-on-secondary-container p-unit rounded-full flex-shrink-0">
+                        <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                    </div>
+                    <div>
+                        <h3 class="font-label-md text-label-md text-primary mb-1">E-mail</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">contato@cuidadomental.com.br</p>
+                    </div>
+                </div>
+                <!-- Info Card: Address -->
+                <div
+                    class="bg-surface-container-low rounded-xl p-stack-sm soft-elevation flex items-start gap-stack-sm hover:bg-surface-container transition-colors">
+                    <div class="bg-secondary-container text-on-secondary-container p-unit rounded-full flex-shrink-0">
+                        <span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                    </div>
+                    <div>
+                        <h3 class="font-label-md text-label-md text-primary mb-1">Endereço</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Av. Paulista, 1000 - Conj. 123</p>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Bela Vista, São Paulo - SP</p>
+                    </div>
+                </div>
+                <!-- Social Links -->
+                <div
+                    class="bg-surface-container-low rounded-xl p-stack-sm soft-elevation flex items-center justify-center gap-stack-sm">
+                    <a class="text-primary hover:text-secondary transition-colors p-unit rounded-full hover:bg-secondary-container"
+                        href="#">
+                        <span class="material-symbols-outlined" data-icon="public">public</span>
+                    </a>
+                    <a class="text-primary hover:text-secondary transition-colors p-unit rounded-full hover:bg-secondary-container"
+                        href="#">
+                        <span class="material-symbols-outlined" data-icon="share">share</span>
+                    </a>
+                </div>
+            </div>
+            <!-- Right Column: Contact Form -->
+            <div class="lg:col-span-7">
+                <div class="bg-surface rounded-xl p-stack-md soft-elevation h-full">
+                    <h2 class="font-h3 text-h3 text-primary mb-stack-sm">Envie uma mensagem</h2>
+                    <form class="flex flex-col gap-stack-sm">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-sm">
+                            <div class="flex flex-col gap-unit">
+                                <label class="font-label-md text-label-md text-on-surface" for="nome">Nome
+                                    completo</label>
+                                <input
+                                    class="w-full bg-surface-container-low border-none rounded-lg p-unit font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-secondary focus:outline-none transition-shadow"
+                                    id="nome" placeholder="Como prefere ser chamado?" type="text" />
+                            </div>
+                            <div class="flex flex-col gap-unit">
+                                <label class="font-label-md text-label-md text-on-surface" for="email">E-mail</label>
+                                <input
+                                    class="w-full bg-surface-container-low border-none rounded-lg p-unit font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-secondary focus:outline-none transition-shadow"
+                                    id="email" placeholder="seu@email.com" type="email" />
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-unit">
+                            <label class="font-label-md text-label-md text-on-surface" for="assunto">Assunto</label>
+                            <input
+                                class="w-full bg-surface-container-low border-none rounded-lg p-unit font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-secondary focus:outline-none transition-shadow"
+                                id="assunto" placeholder="Do que se trata?" type="text" />
+                        </div>
+                        <div class="flex flex-col gap-unit">
+                            <label class="font-label-md text-label-md text-on-surface" for="mensagem">Mensagem</label>
+                            <textarea
+                                class="w-full bg-surface-container-low border-none rounded-lg p-unit font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-secondary focus:outline-none transition-shadow resize-none"
+                                id="mensagem" placeholder="Sinta-se à vontade para escrever o que precisar..."
+                                rows="5"></textarea>
+                        </div>
+                        <div class="mt-unit flex justify-end">
+                            <button
+                                class="bg-primary text-on-primary font-label-md text-label-md px-stack-md py-3 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-all hover:shadow-md flex items-center gap-unit"
+                                type="button">
+                                Enviar Mensagem
+                                <span class="material-symbols-outlined" data-icon="send">send</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- Map Section -->
+        <section class="rounded-xl overflow-hidden soft-elevation h-80 relative bg-surface-container-low">
+            <img alt="Mapa de localização"
+                class="w-full h-full object-cover opacity-70 mix-blend-multiply filter grayscale sepia-[.2] hue-rotate-[90deg]"
+                data-alt="A softly lit, top-down view of a minimalist map interface showing a calm, organized city grid in subtle sage green and off-white tones. The aesthetic is clean, professional, and non-threatening, aligning with a light-mode modern UI. Small, gentle markers indicate a safe harbor location, conveying a sense of order, quietude, and ease of navigation."
+                data-location="São Paulo"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKeySbBSFBOuguynZnFWXEvC229gJmHkv0x2oy8BMTGizCX2NuRSvrpQr9d2r1tP3n2Y3MvTxTpNt3fp0rrvRqRuUMbE_fHxS_hEU1x67hyxQxuahEOJXPBFDVniBSGyx3GiRCqvxJohRqXy889dJC4fO6nBTz_T6xG-qHqbUE6ksHQ2FhgKzfkuqQ3XMo7BY-k_PwaeEq4z5LSjlfugRkssJKrGiyUU8_uUq6uAz04YZUTNJNu2esmN3d_9wJgDA-6PeAV8QzCio" />
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent flex items-end p-stack-md pointer-events-none">
+                <div
+                    class="bg-surface/90 backdrop-blur-md rounded-lg p-stack-sm flex items-center gap-stack-sm shadow-sm pointer-events-auto">
+                    <span class="material-symbols-outlined text-primary" data-icon="pin_drop"
+                        data-weight="fill">pin_drop</span>
+                    <div>
+                        <p class="font-label-md text-label-md text-primary">Cuidado Mental Clínica</p>
+                        <p class="font-caption text-caption text-on-surface-variant">Av. Paulista, 1000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="bg-surface-container dark:bg-surface-container-highest w-full rounded-t-xl bg-tertiary-container/30 dark:bg-tertiary-fixed-dim/10 mt-stack-lg">
+        <div
+            class="grid grid-cols-1 md:grid-cols-4 gap-stack-md px-margin-mobile md:px-gutter py-stack-lg max-w-container-max mx-auto">
+            <div class="col-span-1 md:col-span-2 flex flex-col gap-unit">
+                <div class="font-h3 text-h3 font-semibold text-primary dark:text-primary-fixed">
+                    Cuidado Mental
+                </div>
+                <p class="font-body-md text-body-md text-primary dark:text-primary-fixed mt-unit">
+                    © 2024 Cuidado Mental. Humanismo e acolhimento em cada sessão.
+                </p>
+            </div>
+            <div class="col-span-1 flex flex-col gap-unit">
+                <h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed font-bold mb-unit">Links
+                    Úteis</h4>
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Privacidade</a>
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Termos de Uso</a>
+            </div>
+            <div class="col-span-1 flex flex-col gap-unit">
+                <h4 class="font-label-md text-label-md text-primary dark:text-primary-fixed font-bold mb-unit">Mais</h4>
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Mapa do Site</a>
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Trabalhe Conosco</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

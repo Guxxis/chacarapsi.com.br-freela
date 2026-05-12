@@ -1,7 +1,6 @@
 version: '3.8'
 
 services:
-  # 🌐 Frontend Angular
   front:
     build:
       context: ./front
@@ -13,7 +12,6 @@ services:
     networks:
       - chacarapsi-net
 
-  # ⚙️ Backend Node.js
   back:
     build:
       context: ./back
@@ -33,7 +31,6 @@ services:
     networks:
       - chacarapsi-net
 
-  # 🗄️ Banco de Dados PostgreSQL
   db:
     image: postgres:15-alpine
     restart: unless-stopped

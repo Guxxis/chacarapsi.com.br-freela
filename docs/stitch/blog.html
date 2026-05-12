@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Blog - Cuidado Mental</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#aaccd9",
+                        "on-surface": "#1a1c1a",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f4f3f1",
+                        "surface-container-high": "#e9e8e5",
+                        "inverse-primary": "#abcfb6",
+                        "on-secondary-container": "#496975",
+                        "surface-tint": "#446651",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e3e2e0",
+                        "primary-container": "#7b9e87",
+                        "secondary": "#43636f",
+                        "secondary-container": "#c6e8f6",
+                        "tertiary-fixed-dim": "#cfc5b9",
+                        "on-tertiary-fixed": "#1f1b13",
+                        "on-tertiary-fixed-variant": "#4c463c",
+                        "surface-dim": "#dbdad7",
+                        "surface": "#faf9f6",
+                        "on-background": "#1a1c1a",
+                        "primary-fixed": "#c6ebd1",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#002111",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ebe1d4",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-primary-container": "#143523",
+                        "secondary-fixed": "#c6e8f6",
+                        "on-secondary-fixed": "#001f28",
+                        "on-surface-variant": "#424843",
+                        "primary-fixed-dim": "#abcfb6",
+                        "on-tertiary-container": "#332e25",
+                        "outline": "#727973",
+                        "inverse-on-surface": "#f2f1ee",
+                        "surface-container": "#efeeeb",
+                        "surface-bright": "#faf9f6",
+                        "primary": "#446651",
+                        "on-error-container": "#93000a",
+                        "background": "#faf9f6",
+                        "outline-variant": "#c1c8c1",
+                        "inverse-surface": "#2f312f",
+                        "tertiary": "#645d53",
+                        "tertiary-container": "#9d9589",
+                        "on-secondary-fixed-variant": "#2b4b56",
+                        "on-primary-fixed-variant": "#2d4d3a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "stack-md": "32px",
+                        "gutter": "24px",
+                        "stack-sm": "16px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px",
+                        "stack-lg": "64px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "h3": ["Source Serif 4"],
+                        "h1": ["Source Serif 4"],
+                        "h2": ["Source Serif 4"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "h1": ["48px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "h2": ["36px", { "lineHeight": "1.25", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md text-body-md antialiased">
+    <header
+        class="fixed top-0 w-full z-50 backdrop-blur-xl bg-surface/80 dark:bg-inverse-surface/80 shadow-[0_4px_30px_rgba(68,102,81,0.05)] shadow-sm">
+        <div class="flex justify-between items-center h-20 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+            <div class="font-h2 text-h2 font-semibold text-primary dark:text-primary-fixed">
+                Cuidado Mental
+            </div>
+            <nav class="hidden md:flex gap-8 items-center">
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors font-body-md text-body-md"
+                    href="#">Home</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors font-body-md text-body-md"
+                    href="#">Quem Somos</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors font-body-md text-body-md"
+                    href="#">Serviços</a>
+                <a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary pb-1 font-body-md text-body-md"
+                    href="#">Blog</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors font-body-md text-body-md"
+                    href="#">Contato</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <div class="hidden md:flex gap-4">
+                    <button aria-label="phone" class="text-on-surface-variant hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">phone</span>
+                    </button>
+                    <button aria-label="mail" class="text-on-surface-variant hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">mail</span>
+                    </button>
+                </div>
+                <button
+                    class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-all scale-95 active:scale-90 duration-200">
+                    Agendar Consulta
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="pt-32 pb-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+        <section class="mb-stack-lg text-center md:text-left">
+            <h1 class="font-h1 text-h1 text-primary mb-unit">Espaço de Reflexão</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Artigos, reflexões e ferramentas práticas para ajudar você a cultivar uma mente mais tranquila e uma
+                vida mais equilibrada. Sinta-se em um porto seguro para aprender e crescer.
+            </p>
+        </section>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-stack-lg">
+            <aside class="lg:col-span-3 lg:order-last flex flex-col gap-stack-md">
+                <div class="bg-surface-container rounded-xl p-[32px] shadow-[0_24px_40px_rgba(68,102,81,0.05)]">
+                    <h3 class="font-h3 text-h3 text-on-surface mb-stack-sm">Categorias</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-primary-container text-on-primary-container px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary hover:text-on-primary transition-colors">Ansiedade</span>
+                        <span
+                            class="bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-secondary hover:text-on-secondary transition-colors">Mindfulness</span>
+                        <span
+                            class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary-container hover:text-on-primary-container transition-colors">Autocuidado</span>
+                        <span
+                            class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary-container hover:text-on-primary-container transition-colors">Relações</span>
+                        <span
+                            class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md cursor-pointer hover:bg-primary-container hover:text-on-primary-container transition-colors">Desenvolvimento</span>
+                    </div>
+                </div>
+                <div class="bg-surface-container rounded-xl p-[32px] shadow-[0_24px_40px_rgba(68,102,81,0.05)]">
+                    <h3 class="font-h3 text-h3 text-on-surface mb-stack-sm">Populares</h3>
+                    <ul class="flex flex-col gap-4">
+                        <li>
+                            <a class="group flex flex-col gap-1" href="#">
+                                <span
+                                    class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors line-clamp-2">Como
+                                    estabelecer limites saudáveis no ambiente de trabalho</span>
+                                <span class="font-caption text-caption text-outline">12 de Maio, 2024</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="group flex flex-col gap-1" href="#">
+                                <span
+                                    class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors line-clamp-2">5
+                                    exercícios simples de respiração para momentos de crise</span>
+                                <span class="font-caption text-caption text-outline">05 de Maio, 2024</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="group flex flex-col gap-1" href="#">
+                                <span
+                                    class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors line-clamp-2">A
+                                    importância da rotina do sono para a regulação emocional</span>
+                                <span class="font-caption text-caption text-outline">28 de Abril, 2024</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+            <div class="lg:col-span-9 grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+                <article
+                    class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+                    <img alt="Imagem artigo ansiedade" class="w-full h-48 object-cover rounded-lg mb-2"
+                        data-alt="A serene, humanistic photograph of a person sitting quietly by a large window looking out at a softly lit garden. The lighting is diffused and calming, contributing to a modern, light-mode aesthetic. The color palette emphasizes soft sage greens, warm off-whites, and gentle natural tones to evoke a sense of a 'safe harbor' and anxiety relief. The mood is contemplative and deeply peaceful."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjxVqtG7Fhlc1Ksz1ZjPwdg_runzRtn-9mGail0KtGQ96NNfrGEcBF_MOV9BcpLOHE4i-u-amy4r0qSvPE_1xaqnu7o10dPymN_yQlqUXgBUta_eSidL2761kq4WaIOnB3UShilqSXObyRz_A-5_5ULRyavYpZCCSBsgxyYGzwB5aNMw8KdHdTZj98ct-bmUS1yxgBPe94sdS9gPeeY54_kpSzc0Ul-6rmrrZRwHIV53p6fYwwFo6A3nhIH8Ejz8ov52rjtQYjAn4" />
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="bg-primary-container/30 text-on-primary-container px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Ansiedade</span>
+                        <span class="font-caption text-caption text-outline">15 Mai 2024</span>
+                    </div>
+                    <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Compreendendo os sinais silenciosos da
+                        ansiedade no dia a dia</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                        Muitas vezes, a ansiedade não se manifesta como um ataque de pânico óbvio, mas como um ruído de
+                        fundo constante. Aprenda a identificar as pequenas tensões corporais e a procrastinação como
+                        possíveis sinais e descubra formas gentis de acolher esse sentimento.
+                    </p>
+                    <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group"
+                        href="#">
+                        Leia Mais
+                        <span
+                            class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                    </a>
+                </article>
+                <article
+                    class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+                    <img alt="Imagem artigo mindfulness" class="w-full h-48 object-cover rounded-lg mb-2"
+                        data-alt="A minimalist and organic still life composition featuring smooth river stones, a small ceramic cup of tea, and a single green leaf on a textured beige surface. The natural daylight casts soft, ambient shadows, creating an atmosphere of mindfulness and grounding. The visual style is humanistic minimalism, utilizing a tranquil palette of muted earth tones and soft whites to promote emotional relief."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlHgmeHws_9q3zY-2JUD0DpMsaWZ_yMh-lMzjbS80HEKumpUUAvJXCk2az40XGvjTYJnk-zqofXdJE_QGwHZ7dsbCFVveaADZv95l15f9hX2DG9_GK61GiS2ELxkj5A0jS8i0lS6-u8hJGC4C655llGtIk7tSsB2Q7d1ERCGIkdJQSfLvvjS2vkueViAUcrSXs_qJk0FLM-8TO0oWn7Ga2hu07gH-kxf_54IQBz4PZA0ZiO4_K50Zu1TvrnbEVUPPzf925_v9xVtI" />
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="bg-secondary-container/50 text-on-secondary-container px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Mindfulness</span>
+                        <span class="font-caption text-caption text-outline">10 Mai 2024</span>
+                    </div>
+                    <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Atenção Plena: Uma pausa necessária em um
+                        mundo acelerado</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                        Praticar mindfulness não exige horas de meditação isolada. Descubra como inserir breves momentos
+                        de consciência no seu cotidiano — enquanto toma café ou caminha — para reduzir o cortisol e
+                        reconectar-se com o presente.
+                    </p>
+                    <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group"
+                        href="#">
+                        Leia Mais
+                        <span
+                            class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                    </a>
+                </article>
+                <article
+                    class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+                    <img alt="Imagem artigo autocuidado" class="w-full h-48 object-cover rounded-lg mb-2"
+                        data-alt="A gentle, soft-focus image of hands holding an open journal with a smooth wooden pen resting on the pages. The setting is warm and inviting, illuminated by natural morning light that creates a breathable, uncluttered composition. The colors are predominantly warm whites, soft secondary blues, and natural wood tones, reflecting a professional yet humanistic approach to self-care and mental well-being."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu4kXh72Hia9llrF9rtwWJsbVZhYN6k34MxKEO07HHHsKidVzou5xa12_M9UqZ9jKXV8kc5dLiYf5o2emSyrptmQona2-Im-By_f4_L0lcTBpzys5AqSGp3AkXFSxtIoR9_k_156AeCISXf7o16yvA2aaJhQC4IlkeLM1Cp6OAePH8RBw-dPB8rxfOOqrfJd8vnM_P5YokYcaoGNyacDY2nwMwpq3p7YG_S3FQQmgv8q8hWh2185QnW-5LHlGEB4OFdkoOI3ycbUM" />
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="bg-tertiary-container/30 text-on-tertiary-container px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Autocuidado</span>
+                        <span class="font-caption text-caption text-outline">02 Mai 2024</span>
+                    </div>
+                    <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Por que o autocuidado verdadeiro não é
+                        egoísmo</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                        Desconstruindo o mito de que cuidar de si mesmo é uma indulgência fútil. Entenda a diferença
+                        entre conforto temporário e autocuidado estrutural, e como nutrir suas próprias bases é
+                        essencial para poder cuidar dos outros de forma sustentável.
+                    </p>
+                    <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group"
+                        href="#">
+                        Leia Mais
+                        <span
+                            class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                    </a>
+                </article>
+                <article
+                    class="bg-surface-container rounded-xl p-[32px] flex flex-col gap-4 shadow-[0_24px_40px_rgba(68,102,81,0.05)] hover:shadow-[0_32px_50px_rgba(68,102,81,0.08)] transition-all duration-300">
+                    <img alt="Imagem artigo relações" class="w-full h-48 object-cover rounded-lg mb-2"
+                        data-alt="A warm, candid shot of two people sitting on a comfortable linen sofa, engaged in a quiet, supportive conversation. The background is slightly blurred, focusing on their relaxed posture and connection. The lighting is soft and natural, enhancing the 'safe harbor' brand identity. The palette features harmonious sage greens, soft off-whites, and gentle tonal layering to communicate empathy and professional care."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf64ct6wwGjRNtw_t7NuUjpMRky30KwFg_yXtmDz6ajOAcIR3PuudlgA_wby6bDP448h3ptbPR1p13YFMPmXy4Yzj-ee8utcr8HbZB9MOIoO2XojEd5iLEG5Qf0QT4JYnepANhJHEsZjE8LH0B4F_t6KsFhRBE80LMFLVN-NS6SLYyqvzp4XNsZXm6d9Hv2KBGc4baMjpctVmqDiBoV7306wEpkIXB55OWu6nsqAi_k4I4gBDSLrFn-GA4XM4DmmeA1I3BoaLcieE" />
+                    <div class="flex justify-between items-center">
+                        <span
+                            class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full font-caption text-caption uppercase tracking-wider">Relações</span>
+                        <span class="font-caption text-caption text-outline">25 Abr 2024</span>
+                    </div>
+                    <h2 class="font-h3 text-h3 text-on-surface line-clamp-2">Comunicação Não-Violenta: Construindo
+                        pontes em vez de muros</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 flex-grow">
+                        Conflitos são naturais, mas a forma como os gerenciamos define a saúde de nossos
+                        relacionamentos. Explore os princípios básicos da Comunicação Não-Violenta (CNV) para expressar
+                        suas necessidades com clareza e empatia.
+                    </p>
+                    <a class="text-primary font-label-md text-label-md flex items-center gap-2 mt-2 hover:text-secondary transition-colors group"
+                        href="#">
+                        Leia Mais
+                        <span
+                            class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </main>
+    <footer
+        class="bg-surface-container dark:bg-surface-container-highest w-full rounded-t-xl bg-tertiary-container/30 dark:bg-tertiary-fixed-dim/10 mt-stack-lg">
+        <div
+            class="grid grid-cols-1 md:grid-cols-4 gap-stack-md px-margin-mobile md:px-gutter py-stack-lg max-w-container-max mx-auto">
+            <div class="md:col-span-1 flex flex-col gap-4">
+                <div class="font-h3 text-h3 font-semibold text-primary dark:text-primary-fixed">
+                    Cuidado Mental
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                    Um porto seguro para sua mente. Profissionalismo e acolhimento humano em cada detalhe.
+                </p>
+            </div>
+            <div class="md:col-span-2 flex items-center md:justify-center">
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                    © 2024 Cuidado Mental. Humanismo e acolhimento em cada sessão.
+                </p>
+            </div>
+            <div class="md:col-span-1 flex flex-col items-start md:items-end gap-2">
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Privacidade</a>
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Termos de Uso</a>
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Mapa do Site</a>
+                <a class="font-body-md text-body-md text-on-secondary-fixed-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline underline-offset-4 opacity-80 hover:opacity-100 transition-opacity"
+                    href="#">Trabalhe Conosco</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
