@@ -2,15 +2,19 @@ FROM node:22-alpine
 
 WORKDIR /app
 
-# Copia e instala apenas as dependências de produção
+# Instala dependências
 COPY package*.json ./
-RUN npm ci --omit=dev
+RUN npm install
 
-# Copia o resto do código da API
+# Copia o código
 COPY . .
 
-# Expõe a porta que a aplicação roda
+# Gera o client do Prisma e compila o TypeScript
+RUN npx prisma generate
+RUN npx tsc
+
+# Expõe a porta
 EXPOSE 3000
 
-# Comando para rodar a aplicação
-CMD ["node", "index.js"]
+# Comando para rodar a aplicação compilada
+CMD ["node", "dist/index.js"]
