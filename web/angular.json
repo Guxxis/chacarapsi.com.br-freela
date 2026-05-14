@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "front": {
+    "web": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -54,10 +54,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "front:build:production"
+              "buildTarget": "web:build:production"
             },
             "development": {
-              "buildTarget": "front:build:development"
+              "buildTarget": "web:build:development"
             }
           },
           "defaultConfiguration": "development"
