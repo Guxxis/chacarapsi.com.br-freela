@@ -12,6 +12,17 @@ services:
     networks:
       - chacarapsi-net
 
+  admin:
+    build:
+      context: ./admin
+      dockerfile: Dockerfile
+    ports:
+      - "4300:80"
+    depends_on:
+      - server
+    networks:
+      - chacarapsi-net
+
   server:
     build:
       context: ./server
@@ -21,11 +32,8 @@ services:
     environment:
       - NODE_ENV=production
       - PORT=3000
-      - DB_HOST=db
-      - DB_PORT=5432
-      - DB_USER=postgres
-      - DB_PASS=postgres_secret
-      - DB_NAME=chacarapsi
+      - DATABASE_URL=postgresql://postgres:postgres_secret@db:5432/chacarapsi?schema=public
+      - JWT_SECRET=chacarapsi-secret-key-change-me
     depends_on:
       - db
     networks:
