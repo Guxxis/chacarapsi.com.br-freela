@@ -1,0 +1,71 @@
+schema: spec-driven
+
+context: |
+  ## Produto: ChácaraPsi (chacarapsi.com.br)
+  Site institucional + painel administrativo (CMS) para clínica de psicologia em São Paulo.
+  Projeto piloto (Fase 1 MVP) de uma Agência Web & SaaS que atende pequenos comércios e prestadores de serviços.
+
+  ## Negócio do Cliente
+  - **Cliente:** ChácaraPsi – Clínica de Psicologia e Bem-estar Mental
+  - **Endereço:** Rua Américo Brasiliense, 2171 – Sala 203, Chácara Santo Antônio, São Paulo/SP
+  - **Serviços:** Psicoterapia Individual, Terapia de Casal/Familiar, Orientação Vocacional
+  - **Domínio:** chacarapsi.com.br
+
+  ## Tech Stack
+  - **Backend:** Node.js 22, Express 5, TypeScript, Prisma 7 + PostgreSQL 15
+  - **Frontend (site público):** Angular 21, TailwindCSS 3, Server-Side Rendering (SSR) para SEO
+  - **Frontend (admin):** Angular 21, TailwindCSS 4, SPA protegida por JWT
+  - **Infra:** Docker Compose (dev) → Docker Swarm + Traefik (produção, Digital Ocean)
+  - **CI/CD:** GitHub Actions → Docker Hub → docker service update no Swarm
+
+  ## Estrutura do Monorepo
+  - server/ – API Express com Prisma; autenticação JWT
+  - web/    – Site público Angular (SSR)
+  - admin/  – Painel admin Angular (SPA)
+  - docs/   – Contexto do cliente, textos e mockups
+  - openspec/ – Specs e tasks do projeto
+
+  ## Modelos de Dados Existentes (Prisma)
+  - User (id, name, email, password_hash)
+  - Post (id, title, slug, content, excerpt, cover_image_url, category, published)
+  - Service (id, title, slug, description, icon, order)
+  - SiteSetting (id, key, value) — configurações chave-valor do site
+
+  ## Rotas de API Existentes
+  - POST /api/auth/login, POST /api/auth/init
+  - GET|POST|PUT|DELETE /api/posts (/:slug e /:id)
+  - GET|POST|PUT|DELETE /api/services (/:slug e /:id)
+  - GET|POST /api/settings
+  - POST /api/upload
+
+  ## Convenções
+  - Conventional Commits (commitlint + husky)
+  - ESLint + Prettier configurados na raiz
+  - Rotas públicas em português: /quem-somos, /servicos, /blog, /contato
+  - Autenticação: JWT (24h) no admin; sites públicos consomem endpoints GET sem auth
+  - Variáveis de ambiente via .env; nunca hardcoded
+
+  ## O que JÁ está implementado
+  - CRUD completo de Posts, Services, Settings, Upload no backend
+  - Admin SPA: login, dashboard, gerenciar posts/serviços/configurações
+  - Estrutura de páginas do site público (componentes Angular existem mas usam dados estáticos)
+  - Docker Compose para desenvolvimento local
+
+  ## O que AINDA falta (escopo restante do MVP)
+  1. Site público consumindo a API (serviços dinâmicos, posts dinâmicos, configurações do site)
+  2. Formulário de contato: endpoint POST /api/contact + envio de e-mail (Nodemailer)
+  3. SSR (Angular Universal) no projeto web/ para indexação pelo Google
+  4. SEO: meta tags dinâmicas, title por página, Open Graph
+  5. CI/CD: GitHub Actions para build + push Docker + deploy no Swarm
+  6. Deploy: Swarm na Digital Ocean (Traefik, SSL automático, DNS chacarapsi.com.br)
+
+rules:
+  proposal:
+    - Escreva em português (pt-BR)
+    - Seja objetivo; sem seções desnecessárias
+    - Inclua sempre uma seção "Não está no escopo" para delimitar o MVP
+  tasks:
+    - Escreva em português (pt-BR)
+    - Cada task deve caber em no máximo 2 horas de trabalho
+    - Referencie arquivos concretos do repositório quando relevante
+    - Prefira editar arquivos existentes a criar novos

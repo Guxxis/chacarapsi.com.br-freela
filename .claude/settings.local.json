@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse \"G:\\\\Meu Drive\\\\brain\\\\41_Agencia-Web-Saas\")",
+      "Bash(Select-Object FullName, Length)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\gusta\\\\Documents\\\\Workspace\\\\repositorys\\\\chacarapsi.com.br-freela\" -Force)",
+      "Bash(Select-Object -Property Mode, Name)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}
